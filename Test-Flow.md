@@ -47,10 +47,9 @@ Close Browser
 ## Step 1 - Read Runtime Configuration
 The test first retrieves the Salesforce credentials from environment variables:
 
-text ```
 SALESFORCE_USERNAME
 SALESFORCE_PASSWORD
-```
+
 
 The Java test assesses these values through: 
 
