@@ -219,7 +219,7 @@ driver.quit();
 is called when a browser session exists.
 This closes the automated browser and releases the WebDriver process.
 
-### PASS Conditions
+## PASS Conditions
 The current MVP passes when:
 - runtime credentials are available
 - Salesforce login completes
@@ -227,7 +227,7 @@ The current MVP passes when:
 - the Account object route loads successfully
 - the expected URL condition is satisfied
 
-### FAIL Conditions
+## FAIL Conditions
 The test can fail when:
 - required environment variables are missing
 - Salesforce login fields cannot be located
@@ -238,7 +238,7 @@ The test can fail when:
 - an explicit wait reaches its timeout
 - the final JUnit assertion fails
 
-### Why the Flow Is Kept Small
+## Why the Flow Is Kept Small
 The test deliberately validates one primary business capability:
 Can an authenticated Selenium session successfully reach the Salesforce Accounts area?
 
@@ -249,7 +249,7 @@ Keeping the workflow narrow provides several benefits:
 - the demo is easy to explain
 - future scenarios can be added independently if justified
 
-### Workflow Testing Relevance
+## Workflow Testing Relevance
 The same test-flow pattern can be applied to larger workflow-driven systems.
 For example:
 Business Process Begins
