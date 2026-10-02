@@ -26,6 +26,7 @@ Navigate to Salesforce Accounts
 Validate expected application state
     ↓
 PASS / FAIL
+```
 
 The current MVP successfully validates authenticated access to the Salesforce Accounts area.
 
@@ -81,7 +82,7 @@ This Wiki is organized into the following engineering topics:
 - Troubleshooting — common failures encountered during development
 - MVP and Code Freeze — current project status and change-control expectations
 
-Current Status
+## Current Status
 MVP COMPLETE
 The current implementation is under a development code freeze.
 The project currently meets its intended demonstration goals and will not receive additional functional changes unless a documented requirement justifies breaking the freeze.
@@ -93,7 +94,7 @@ Future changes should include:
 - effort estimation
 - explicit approval before implementation
 
-##Engineering Principle
+## Engineering Principle
 
 ***Wisdom Before Action.***
 
