@@ -311,11 +311,11 @@ In a workflow platform such as Appian, similar considerations could apply when p
 
 The testing question becomes larger than:
 
-_Did the user click the button?_
+**_Did the user click the button?_**
 
 It becomes:
 
-_Did the authorized actor successfully cross the authentication boundary and reach the expected downstream state?_
+**_Did the authorized actor successfully cross the authentication boundary and reach the expected downstream state?_**
 
 ## Engineering Takeaway
 
